@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#9fa0d7" />
+    <meta
+      name="description"
+      content="星願舖 STARWISH 畢業專題已圓滿落幕，並於 12/30 正式結束網站營運。感謝大家這段時間的支持與陪伴，祝大家追星順利！"
+    />
+    <meta property="og:title" content="星願舖 STARWISH｜網站結束營運公告" />
+    <meta
+      property="og:description"
+      content="謝謝大家成為我們成績單的其中之一，祝大家追星順利！💫💖"
+    />
+    <meta property="og:image" content="./logo.png" />
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>星願舖 STARWISH｜結束營運公告</title>
+    <style>
+      :root {
+        /* 星願舖品牌色系 */
+        --primary-color: #9fa0d7;
+        --primary-dark: #7f80b2;
+        --primary-deep: #7b6fba;
+        --accent-color: #fff2df;
+        --soft-purple-bg: #f8f5fc;
+        --soft-purple-border: #efe6fa;
+
+        /* 介面與文字色系 */
+        --bg-color: #f5f6fa;
+        --white: #ffffff;
+        --text-main: #4a4a4a;
+        --text-heading: #3d3444;
+        --text-light: #888888;
+
+        --radius: 12px;
+        --card-radius: 20px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      body {
+        background-color: var(--bg-color);
+        background-image:
+          radial-gradient(circle at 15% 20%, rgba(159, 160, 215, 0.16) 0%, transparent 45%),
+          radial-gradient(circle at 85% 80%, rgba(255, 242, 223, 0.65) 0%, transparent 50%);
+        color: var(--text-main);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        overflow-x: clip;
+      }
+
+      /* ===== 頂部導覽列（延續星願舖 Header 設計） ===== */
+      .header {
+        position: sticky;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: var(--primary-color);
+        border-radius: 0 0 12px 12px;
+        box-shadow: 0 4px 15px rgba(159, 160, 215, 0.25);
+        z-index: 100;
+      }
+
+      .header-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 28px;
+        height: 76px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .header-left {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+      }
+
+      .header-logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid rgba(255, 255, 255, 0.85);
+        background-color: var(--accent-color);
+      }
+
+      .logo-text {
+        font-size: 1.12rem;
+        font-weight: 700;
+        color: var(--white);
+        letter-spacing: 0.5px;
+        white-space: nowrap;
+      }
+
+      .status-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background-color: rgba(255, 255, 255, 0.2);
+        color: var(--white);
+        font-size: 0.82rem;
+        font-weight: 500;
+        letter-spacing: 0.3px;
+        white-space: nowrap;
+      }
+
+      .status-pill i {
+        color: #fff2df;
+        font-size: 0.78rem;
+      }
+
+      /* ===== 主內容區塊 ===== */
+      .main-wrapper {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 18px 48px;
+      }
+
+      .notice-card {
+        width: 100%;
+        max-width: 620px;
+        background-color: var(--white);
+        border-radius: var(--card-radius);
+        border-top: 7px solid var(--primary-color);
+        box-shadow: 0 12px 32px rgba(159, 160, 215, 0.18);
+        padding: 38px 42px 34px;
+        position: relative;
+        animation: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* ===== 卡片頂部視覺與標題 ===== */
+      .notice-hero {
+        text-align: center;
+        margin-bottom: 26px;
+      }
+
+      .logo-showcase {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 14px;
+      }
+
+      .hero-logo {
+        width: 86px;
+        height: 86px;
+        border-radius: 50%;
+        object-fit: cover;
+        background-color: var(--accent-color);
+        border: 3px solid var(--white);
+        box-shadow: 0 6px 20px rgba(159, 160, 215, 0.3);
+      }
+
+      .sparkle {
+        position: absolute;
+        color: var(--primary-color);
+        font-size: 0.95rem;
+        user-select: none;
+        animation: twinkle 3s ease-in-out infinite;
+      }
+
+      .sparkle.s1 {
+        top: -2px;
+        right: -12px;
+        color: #f3c16f;
+      }
+
+      .sparkle.s2 {
+        bottom: 4px;
+        left: -14px;
+        font-size: 0.8rem;
+        animation-delay: 1.4s;
+      }
+
+      @keyframes twinkle {
+        0%, 100% {
+          opacity: 0.45;
+          transform: scale(0.9);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.15);
+        }
+      }
+
+      .notice-badge {
+        display: inline-block;
+        background-color: var(--soft-purple-bg);
+        color: var(--primary-deep);
+        border: 1px solid var(--soft-purple-border);
+        padding: 4px 14px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        margin-bottom: 10px;
+      }
+
+      .notice-title {
+        font-size: 1.55rem;
+        font-weight: 700;
+        color: var(--primary-deep);
+        letter-spacing: 0.5px;
+        margin-bottom: 12px;
+      }
+
+      .milestone-chips {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 12px;
+        border-radius: 20px;
+        border: 1px solid #e6e6f2;
+        background-color: #fbfbfe;
+        font-size: 0.78rem;
+        color: #777;
+      }
+
+      .chip i {
+        color: var(--primary-color);
+        font-size: 0.75rem;
+      }
+
+      /* ===== 公告內文 ===== */
+      .divider-line {
+        height: 1px;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          #e8e6f5 20%,
+          #e8e6f5 80%,
+          transparent 100%
+        );
+        margin: 22px 0 24px;
+      }
+
+      .notice-content {
+        font-size: 1rem;
+        line-height: 1.9;
+        color: var(--text-main);
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .greeting {
+        font-size: 1.08rem;
+        font-weight: 700;
+        color: var(--text-heading);
+      }
+
+      .highlight-date {
+        color: var(--primary-deep);
+        font-weight: 700;
+      }
+
+      .blessing-box {
+        margin-top: 4px;
+        background: linear-gradient(135deg, #fff8ee 0%, #f8f5fc 100%);
+        border: 1px solid #efe8f8;
+        border-radius: var(--radius);
+        padding: 16px 20px;
+        text-align: center;
+        font-weight: 700;
+        font-size: 1.05rem;
+        color: var(--text-heading);
+        letter-spacing: 0.3px;
+      }
+
+      .signature {
+        margin-top: 6px;
+        padding-top: 18px;
+        border-top: 1px dashed #ececf6;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 0.9rem;
+        color: var(--text-light);
+      }
+
+      .signature-team {
+        font-weight: 600;
+        color: #666;
+      }
+
+      /* ===== 社群連結按鈕 ===== */
+      .action-area {
+        margin-top: 26px;
+        text-align: center;
+      }
+
+      .social-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .btn-social {
+        width: 100%;
+        max-width: 320px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background-color: var(--primary-color);
+        color: var(--white);
+        text-decoration: none;
+        padding: 13px 24px;
+        border-radius: 999px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        letter-spacing: 0.3px;
+        box-shadow: 0 4px 16px rgba(159, 160, 215, 0.38);
+        transition: all 0.22s ease;
+      }
+
+      .btn-social:hover {
+        background-color: var(--primary-dark);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(127, 128, 178, 0.45);
+      }
+
+      .btn-social i {
+        font-size: 1.15rem;
+      }
+
+      .action-hint {
+        margin-top: 12px;
+        font-size: 0.8rem;
+        color: var(--text-light);
+      }
+
+      /* ===== 頁尾 ===== */
+      .footer {
+        text-align: center;
+        padding: 0 16px 28px;
+        font-size: 0.8rem;
+        color: var(--text-light);
+      }
+
+      /* ===== 手機版響應式微調 ===== */
+      @media (max-width: 600px) {
+        .header-content {
+          height: 64px;
+          padding: 0 16px;
+        }
+
+        .header-logo {
+          width: 34px;
+          height: 34px;
+        }
+
+        .logo-text {
+          font-size: 1rem;
+        }
+
+        .status-pill {
+          padding: 4px 10px;
+          font-size: 0.75rem;
+        }
+
+        .main-wrapper {
+          padding: 24px 14px 36px;
+        }
+
+        .notice-card {
+          padding: 28px 22px 26px;
+          border-radius: 16px;
+        }
+
+        .hero-logo {
+          width: 74px;
+          height: 74px;
+        }
+
+        .notice-title {
+          font-size: 1.32rem;
+        }
+
+        .notice-content {
+          font-size: 0.95rem;
+          line-height: 1.85;
+        }
+
+        .blessing-box {
+          padding: 14px 16px;
+          font-size: 0.98rem;
+        }
+
+        .social-buttons {
+          gap: 10px;
+        }
+
+        .btn-social {
+          max-width: none;
+          padding: 12px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 頂部星願舖 Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="header-left">
+          <img src="./logo.png" alt="星願舖 STARWISH Logo" class="header-logo" />
+          <span class="logo-text">星願舖 x 周邊研究室</span>
+        </div>
+        <span class="status-pill">
+          <i class="fa-solid fa-star"></i>
+          營運已結束
+        </span>
+      </div>
+    </header>
+
+    <!-- 關閉公告主卡片 -->
+    <main class="main-wrapper">
+      <article class="notice-card">
+        <div class="notice-hero">
+          <div class="logo-showcase">
+            <span class="sparkle s1">✦</span>
+            <img src="./logo.png" alt="STARWISH Logo" class="hero-logo" />
+            <span class="sparkle s2">✦</span>
+          </div>
+          <div>
+            <span class="notice-badge">✦ 畢業專題圓滿落幕 ✦</span>
+          </div>
+          <h1 class="notice-title">網站結束營運公告</h1>
+          <div class="milestone-chips">
+            <span class="chip">
+              <i class="fa-solid fa-award"></i>
+              12/19 最後成果發表及擺攤
+            </span>
+            <span class="chip">
+              <i class="fa-solid fa-moon"></i>
+              12/30 正式結束營運
+            </span>
+          </div>
+        </div>
+
+        <div class="divider-line"></div>
+
+        <div class="notice-content">
+          <p class="greeting">大家好，這裡是星願舖 STARWISH 💫</p>
+
+          <p>
+            我們的畢業專題已在
+            <span class="highlight-date">12/19</span>
+            完成了最後一次成果發表及擺攤；經夥伴們共同討論各自的未來規劃後，我們決定於
+            <span class="highlight-date">12/30</span>
+            正式結束網站營運。
+          </p>
+
+          <p>
+            至於星願舖的社群帳號，承載著我們五位成員一年半以來的歷程與心血，因此暫定不會刪除，將繼續留存這份珍貴的回憶。謝謝大家這段時間的陪伴——無論是否參與過我們舉辦的線上、線下活動以及使用過本網站，都很感謝你們成為我們這份成績單的其中之一。
+          </p>
+
+          <div class="blessing-box">最後，祝大家追星順利！🔚💖</div>
+
+          <div class="signature">
+            <span class="signature-team">星願舖 STARWISH 團隊 敬上</span>
+            <span>Thank you for every wish ✨</span>
+          </div>
+        </div>
+
+        <div class="action-area">
+          <div class="social-buttons">
+            <a
+              href="https://www.instagram.com/ndhu_starwish/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-social"
+            >
+              <i class="fa-brands fa-instagram"></i>
+              Instagram (@ndhu_starwish)
+            </a>
+            <a
+              href="https://www.threads.com/@ndhu_starwish"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-social"
+            >
+              <i class="fa-brands fa-threads"></i>
+              Threads (@ndhu_starwish)
+            </a>
+          </div>
+          <p class="action-hint">社群帳號將持續保留，歡迎隨時回來看看我們的足跡</p>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      © 星願舖 STARWISH x 周邊研究室
+    </footer>
+  </body>
+</html>
